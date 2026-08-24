@@ -1,7 +1,7 @@
 <!-- ✨ Alan Melendez - README ✨ -->
 
 <h1 align="center">👋 Welcome to My Code Universe!</h1>
-<h3 align="center">Fullstack Developer • Code Craftsman • Coffee Fueled Human ☕</h3>
+<h3 align="center">Fullstack Developer • AI Integrator • Coffee/Beer Fueled Human ☕XD</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&color=22D3EE&center=true&vCenter=true&width=550&lines=Hi!+I'm+Alan+Melendez!;Fullstack+Developer+from+Mexico!;I+turn+coffee+into+clean+code!;Breaking+bugs+since+2015!;Welcome+to+my+GitHub+playground!"/>
@@ -17,10 +17,10 @@ I believe code should be functional, beautiful, and maybe make you chuckle a bit
 - 💼 **Currently:** Fullstack Developer  
 - 🚀 **Tech Stack:**  
   - **Frontend:** Angular, TypeScript, HTML, CSS  
-  - **Backend:** C# (.NET 8+), PHP (Laravel), NestJS  
-  - **Databases:** MySQL, SQL Server, MongoDB  
-  - **Mobile:** Flutter, Ionic (Angular/TypeScript), learning React Native  
-  - **Dev Tools:** Docker, GitHub, Postman  
+  - **Backend:** C# (.NET 8+), Python (Flask & Django) 
+  - **Databases:** MySQL, SQL Server, MongoDB, ChromaDB  
+  - **Mobile:** Flutter, Ionic (Angular/TypeScript)
+  - **Dev Tools:** Docker, GitHub, Postman, SonarQube, Jenkins
 - 🌱 **Always learning:** Whatever breaks my build this week.  
 
 ---
