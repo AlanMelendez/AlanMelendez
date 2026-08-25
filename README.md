@@ -1,7 +1,7 @@
 <!-- ✨ Alan Melendez - README ✨ -->
 
 <h1 align="center">👋 Welcome to My Code Universe!</h1>
-<h3 align="center">Fullstack Developer • AI Integrator • Coffee/Beer Fueled Human ☕XD</h3>
+<h3 align="center">Fullstack Developer • AI Integrator • Coffee Fueled Human☕</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&color=22D3EE&center=true&vCenter=true&width=550&lines=Hi!+I'm+Alan+Melendez!;Fullstack+Developer+from+Mexico!;I+turn+coffee+into+clean+code!;Breaking+bugs+since+2015!;Welcome+to+my+GitHub+playground!"/>
@@ -80,7 +80,7 @@ I believe code should be functional, beautiful, and maybe make you chuckle a bit
 | 🍎 **MacBook Pro M4** | 16GB RAM / 1TB SSD / macOS |
 | 🖥️ **Monitors** | Acer Nitro 27" 144Hz, Samsung 27" + 24" (Portrait) |
 | 🎧 **Headphones** | QCY H3 & HT05 (because silence = productivity) |
-| ⌨ **Keyboards** | Lily58 Pro, Corne Split, Ajazz AKS068 Pro (yeah, I build my own 😎) |
+| ⌨ **Keyboards** | Lily58 Pro, Corne Split, Ajazz AKS068 Pro |
 | 🖱️ **Mice** | E-YOOSO BT-Mouse & Ocelot Gaming Black |
 
 ---
@@ -95,13 +95,6 @@ I believe code should be functional, beautiful, and maybe make you chuckle a bit
 <p align="center">
   <img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlanMelendez&theme=tokyo-night" />
 </p>
-
----
-
-## 😂 Fun Fact  
-
-> My code runs on caffeine, curiosity, and chaos.  
-If something breaks, it’s *probably* a feature. 😎  
 
 ---
 
