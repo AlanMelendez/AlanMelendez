@@ -1,115 +1,54 @@
-<!-- ✨ Alan Melendez - README ✨ -->
-
-<h1 align="center">👋 Welcome to My Code Universe!</h1>
-<h3 align="center">Fullstack Developer • AI Integrator • Coffee Fueled Human☕</h3>
+<h1 align="center">Hi, I’m Alan Melendez 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&color=22D3EE&center=true&vCenter=true&width=550&lines=Hi!+I'm+Alan+Melendez!;Fullstack+Developer+from+Mexico!;I+turn+coffee+into+clean+code!;Breaking+bugs+since+2015!;Welcome+to+my+GitHub+playground!"/>
+  <strong>Computer Engineer · Senior Full Stack Developer</strong><br>
+  Mexico 🇲🇽 &nbsp;·&nbsp; Cloud &amp; AI Architecture
 </p>
-
----
-
-## 🧠 About Me  
-
-👨‍💻 Hey there! I'm **Alan Melendez** 🇲🇽🌮 — a *Fullstack Developer* who enjoys crafting awesome web and mobile experiences.  
-I believe code should be functional, beautiful, and maybe make you chuckle a bit 😎  
-
-- 💼 **Currently:** Fullstack Developer  
-- 🚀 **Tech Stack:**  
-  - **Frontend:** Angular, TypeScript, HTML, CSS  
-  - **Backend:** C# (.NET 8+), Python (Flask & Django) 
-  - **Databases:** MySQL, SQL Server, MongoDB, ChromaDB  
-  - **Mobile:** Flutter, Ionic (Angular/TypeScript)
-  - **Dev Tools:** Docker, GitHub, Postman, SonarQube, Jenkins
-- 🌱 **Always learning:** Whatever breaks my build this week.  
-
----
-
-## 📬 Let’s Connect  
 
 <p align="center">
-  <a href="mailto:alanmelendezalaan@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/alan-melendez-bb3537218/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://alancuevasmelendez.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://alancuevasmelendez.com/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/alan-melendez-bb3537218/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:alanmelendezalaan@outlook.com">Email</a>
 </p>
 
----
+I build **.NET APIs**, **Angular web apps**, and **Flutter mobile apps**. My favorite part of full-stack work is following a request from a tap on a screen all the way to the database and back.
 
-## 🧩 Tech Arsenal  
+Two questions drive my side projects. How do you keep orders in sync when a service goes offline? When should an AI assistant pause for human approval?
 
-### 💾 Languages  
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+## Selected projects
 
-### 💻 Operating Systems  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+| Project | What you can try |
+| --- | --- |
+| [BlazorAI](https://github.com/AlanMelendez/AIWebChatBot_NET_10) | Stream a chat response in .NET 10, then approve or reject the assistant’s request to send a mock email. |
+| [Ticketing APIs](https://github.com/AlanMelendez/ApacheKafka_MicroServices_NET_09) | Run separate .NET 9 APIs for commands and queries with a MongoDB replica set. |
+| [Semantic search](https://github.com/AlanMelendez/SimilaritySearch_ChromaDB) | Search for `apple` and see how ChromaDB ranks related phrases like `red fruit` using sentence embeddings. |
+| [Multilingual Angular](https://github.com/AlanMelendez/i18n-ngx-translate-ssr-AngularV19) | Explore how Angular 19 loads translations with `ngx-translate` and replays early browser events after hydration. |
 
-### 🗄️ Databases  
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+## What I’m working on
 
-### 🧱 Frameworks & DevOps  
-**Frontend:**  
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+- **[E-commerce microservices](https://github.com/AlanMelendez/EcommerceMicroservices)** — I’m using a .NET 10 storefront backend to learn distributed systems one feature at a time, from caching a product lookup to handling duplicate order events.
+- **[Azure development](https://github.com/AlanMelendez/Flocci-Azure-Practice-Services)** — I’m running an Azure emulator locally with Docker to practice building and testing Azure Functions.
 
-**Backend:**  
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+## My toolkit
 
-**DevOps / Infra:**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, ASP.NET Core, Entity Framework Core, Python, Flask, Django |
+| Web & mobile | TypeScript, Angular, Ionic, Dart, Flutter, Blazor |
+| Data & messaging | SQL Server, MySQL, MongoDB, Redis, Kafka |
+| AI | Microsoft.Extensions.AI, Sentence Transformers, ChromaDB |
+| Delivery | Docker, Azure DevOps, Jenkins, SonarQube |
 
----
-
-## ⚙️ Work Setup (a.k.a. My Batcave 🦇)
+<details>
+<summary>🦇 Inside the Batcave</summary>
 
 | Gear | Description |
 |------|--------------|
-| 💻 **Dell Latitude** | i5 11th Gen / 16GB DDR4 / 1TB SSD / Linux Mint |
-| 🍎 **MacBook Pro M4** | 16GB RAM / 1TB SSD / macOS |
-| 🖥️ **Monitors** | Acer Nitro 27" 144Hz, Samsung 27" + 24" (Portrait) |
+| 💻 **Dell Latitude** | 11th Gen Core i5 / 16 GB DDR4 / 1 TB SSD / Linux Mint |
+| 🍎 **MacBook Pro M4** | 16 GB RAM / 1 TB SSD / macOS |
+| 🖥️ **Monitors** | Acer Nitro 27" 144 Hz, Samsung 27" + 24" (portrait) |
 | 🎧 **Headphones** | QCY H3 & HT05 (because silence = productivity) |
 | ⌨ **Keyboards** | Lily58 Pro, Corne Split, Ajazz AKS068 Pro |
 | 🖱️ **Mice** | E-YOOSO BT-Mouse & Ocelot Gaming Black |
 
----
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlanMelendez&show_icons=true&theme=tokyonight" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlanMelendez&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlanMelendez&theme=tokyo-night" />
-</p>
-
----
-
-## 💬 Thanks for Stopping By!
-
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3R4M2hlZjFjcmZ3bHd6ZW1zMWJ4ZjV3eHhpdGV4YWl3eDU5N2M0NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/G96zgIcQn1L2xpmdxi/giphy.gif" width="200"/>
-</p>
-
-<p align="center">
-  ⭐ If you liked my profile, drop a star on a repo or connect with me — let’s build something epic together!
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlanMelendez&label=Profile+Views&color=brightgreen&style=flat-square" alt="Profile Views"/>
-</p>
+</details>
